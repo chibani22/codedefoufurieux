@@ -1,0 +1,629 @@
+{
+  "modules": [
+    {
+      "id": 0,
+      "title": "Démo - Qu'est-ce que la programmation?",
+      "shortTitle": "Module 0: Démo",
+      "duration": "20min",
+      "description": "Découvrez les bases de la programmation avec ce module de démonstration accessible à tous.",
+      "isDemo": true,
+      "sections": [
+        {
+          "id": "0.1",
+          "title": "Qu'est-ce que la programmation?",
+          "content": "La programmation, c'est un peu comme écrire une recette de cuisine pour un ordinateur. L'ordinateur, bien que très rapide, est incapable de réfléchir par lui-même. Il a besoin d'une liste d'instructions très précises, écrites dans un langage qu'il peut comprendre, pour accomplir une tâche. Ces instructions forment ce que l'on appelle un programme ou un script.\n\nIl existe de nombreux langages de programmation. Nous allons apprendre le Python, un langage très populaire car il est réputé pour être facile à lire et à écrire, même pour les débutants. Sa syntaxe est claire et se rapproche de la langue anglaise. Python est utilisé partout : dans les sciences, pour créer des sites web, dans l'intelligence artificielle, et bien plus encore.",
+          "quiz": [
+            {
+              "id": "0.1.1",
+              "type": "multiple-choice",
+              "question": "Lequel de ces énoncés décrit le mieux le rôle d'un langage de programmation?",
+              "options": [
+                "C'est un logiciel qui exécute des calculs.",
+                "C'est un ensemble de règles de grammaire (syntaxe) pour donner des instructions à un ordinateur.",
+                "C'est un document texte qui décrit ce qu'un programme doit faire."
+              ],
+              "correctAnswer": 1,
+              "explanation": "Un langage de programmation est un ensemble de règles et de syntaxe pour communiquer des instructions à un ordinateur."
+            },
+            {
+              "id": "0.1.2",
+              "type": "multiple-choice",
+              "question": "Considérez la ligne de code print(\"Bonjour\"). Qu'est-ce qui se passerait si on l'écrivait Print(\"Bonjour\")?",
+              "options": [
+                "Rien de différent, le langage ne fait pas de différence.",
+                "Le mot \"Bonjour\" s'afficherait en majuscules.",
+                "Le programme générerait une erreur car Python est sensible à la casse (il différencie majuscules et minuscules)."
+              ],
+              "correctAnswer": 2,
+              "explanation": "Python est sensible à la casse. 'print' en minuscules est une fonction valide, mais 'Print' avec une majuscule n'existe pas."
+            },
+            {
+              "id": "0.1.3",
+              "type": "multiple-choice",
+              "question": "Pourquoi est-il important de ne rien avoir à installer pour ce cours?",
+              "options": [
+                "Pour éviter les problèmes de compatibilité et de configuration qui peuvent être frustrants pour les débutants.",
+                "Parce que Python ne peut pas être installé sur les ordinateurs des lycées.",
+                "Pour que le code s'exécute plus rapidement."
+              ],
+              "correctAnswer": 0,
+              "explanation": "L'absence d'installation élimine les obstacles techniques et permet de se concentrer sur l'apprentissage du langage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "title": "Premiers Pas avec Python - De la Calculatrice au Script",
+      "shortTitle": "Module 1: Premiers Pas",
+      "duration": "1h30",
+      "description": "Démystifier la programmation en présentant Python comme un outil simple et puissant.",
+      "sections": [
+        {
+          "id": "1.1",
+          "title": "Qu'est-ce que la programmation?",
+          "content": "La programmation, c'est un peu comme écrire une recette de cuisine pour un ordinateur. L'ordinateur, bien que très rapide, est incapable de réfléchir par lui-même. Il a besoin d'une liste d'instructions très précises, écrites dans un langage qu'il peut comprendre, pour accomplir une tâche. Ces instructions forment ce que l'on appelle un programme ou un script.\n\nIl existe de nombreux langages de programmation. Nous allons apprendre le Python, un langage très populaire car il est réputé pour être facile à lire et à écrire, même pour les débutants. Sa syntaxe est claire et se rapproche de la langue anglaise. Python est utilisé partout : dans les sciences, pour créer des sites web, dans l'intelligence artificielle, et bien plus encore.",
+          "quiz": [
+            {
+              "id": "1.1.1",
+              "type": "multiple-choice",
+              "question": "Lequel de ces énoncés décrit le mieux le rôle d'un langage de programmation?",
+              "options": [
+                "C'est un logiciel qui exécute des calculs.",
+                "C'est un ensemble de règles de grammaire (syntaxe) pour donner des instructions à un ordinateur.",
+                "C'est un document texte qui décrit ce qu'un programme doit faire."
+              ],
+              "correctAnswer": 1,
+              "explanation": "Un langage de programmation est un ensemble de règles et de syntaxe pour communiquer des instructions à un ordinateur."
+            },
+            {
+              "id": "1.1.2",
+              "type": "multiple-choice",
+              "question": "Considérez la ligne de code print(\"Bonjour\"). Qu'est-ce qui se passerait si on l'écrivait Print(\"Bonjour\")?",
+              "options": [
+                "Rien de différent, le langage ne fait pas de différence.",
+                "Le mot \"Bonjour\" s'afficherait en majuscules.",
+                "Le programme générerait une erreur car Python est sensible à la casse (il différencie majuscules et minuscules)."
+              ],
+              "correctAnswer": 2,
+              "explanation": "Python est sensible à la casse. 'print' en minuscules est une fonction valide, mais 'Print' avec une majuscule n'existe pas."
+            },
+            {
+              "id": "1.1.3",
+              "type": "multiple-choice",
+              "question": "Pourquoi est-il important de ne rien avoir à installer pour ce cours?",
+              "options": [
+                "Pour éviter les problèmes de compatibilité et de configuration qui peuvent être frustrants pour les débutants.",
+                "Parce que Python ne peut pas être installé sur les ordinateurs des lycées.",
+                "Pour que le code s'exécute plus rapidement."
+              ],
+              "correctAnswer": 0,
+              "explanation": "L'absence d'installation élimine les obstacles techniques et permet de se concentrer sur l'apprentissage du langage."
+            }
+          ]
+        },
+        {
+          "id": "1.2",
+          "title": "La console, une super calculatrice",
+          "content": "Avant d'écrire des programmes complets, commençons par utiliser Python comme une simple calculatrice. La console est une interface où vous pouvez taper une instruction et voir le résultat immédiatement. Python comprend les opérations arithmétiques de base (+, -, *, /) et respecte les priorités de calcul.\n\nOpérateurs spéciaux:\n- Puissance: ** (par exemple, 5^2 s'écrit 5**2)\n- Modulo (reste de la division): % (par exemple, 10 % 3 donne 1)",
+          "codeExamples": [
+            "print(10 + 5)          # Affiche 15",
+            "print(3 * (4 + 2))     # Affiche 18",
+            "print(2**3)            # Affiche 8 (2*2*2)"
+          ],
+          "exercise": {
+            "id": "1.2.1",
+            "type": "code-blanks",
+            "title": "Calculer le prix final avec réduction et TVA",
+            "description": "Complétez le code pour calculer le prix total d'un article après application d'une réduction et ajout de la TVA.",
+            "code": "prix_initial = 150.0  # en euros\ntaux_reduction = 20.0  # en pourcentage\ntaux_tva = 5.5  # en pourcentage\n\n# Calculer le montant de la réduction\nmontant_reduction = prix_initial * (taux_reduction / __)\n\n# Calculer le prix après réduction\nprix_reduit = prix_initial - __\n\n# Calculer le montant de la TVA sur le prix réduit\nmontant_tva = prix_reduit * (taux_tva / 100.0)\n\n# Calculer le prix final\nprix_final = __ + montant_tva\n\nprint(\"Le prix final est de :\", prix_final, \"euros.\")",
+            "blanks": [100, "montant_reduction", "prix_reduit"],
+            "hints": [
+              "Pour convertir un pourcentage en une valeur utilisable dans une multiplication, il faut le diviser par 100.",
+              "Le prix final est le prix après réduction, auquel on ajoute la taxe."
+            ]
+          }
+        },
+        {
+          "id": "1.3",
+          "title": "Les variables: Mettre des informations en boîte",
+          "content": "En programmation, on utilise des variables pour stocker des informations. Imaginez une variable comme une boîte sur laquelle on colle une étiquette (le nom de la variable) et à l'intérieur de laquelle on place une valeur. Pour affecter une valeur à une variable, on utilise le symbole =.",
+          "codeExamples": [
+            "nombre_de_vies = 5",
+            "nom_personnage = \"Arthur\"",
+            "# On peut ensuite utiliser ces variables",
+            "print(\"Le personnage\", nom_personnage, \"a\", nombre_de_vies, \"vies.\")"
+          ],
+          "exercise": {
+            "id": "1.3.1",
+            "type": "code-blanks",
+            "title": "Échanger deux variables",
+            "description": "Le code suivant a pour but d'échanger les valeurs de deux variables, a et b. Complétez-le en utilisant une variable temporaire.",
+            "code": "a = 10\nb = 20\nprint(\"Avant échange : a =\", a, \", b =\", b)\n\n# On a besoin d'une troisième \"boîte\" pour ne pas perdre une valeur\nvariable_temporaire = __  # On sauvegarde la valeur de a\n\na = __  # On peut maintenant écraser a avec la valeur de b\nb = __  # On récupère l'ancienne valeur de a depuis notre sauvegarde\n\nprint(\"Après échange : a =\", a, \", b =\", b)  # Doit afficher a = 20, b = 10",
+            "blanks": ["a", "b", "variable_temporaire"],
+            "hints": [
+              "Imaginez que vous avez deux verres, un rempli d'eau (a) et un de jus (b). Pour échanger leurs contenus, vous avez besoin d'un troisième verre vide (variable_temporaire)."
+            ]
+          }
+        },
+        {
+          "id": "1.4",
+          "title": "Les fonctions print() et input()",
+          "content": "La fonction print() est l'outil principal pour afficher des informations à l'écran. La fonction input() met le programme en pause et attend que l'utilisateur tape quelque chose au clavier. La réponse de l'utilisateur est alors \"capturée\" et peut être stockée dans une variable.",
+          "codeExamples": [
+            "nom_joueur = input(\"Quel est votre nom? \")",
+            "print(\"Bienvenue dans le jeu,\", nom_joueur, \"!\")"
+          ]
+        },
+        {
+          "id": "1.5",
+          "title": "Les types de données: Nombres et Mots",
+          "content": "En Python, toutes les données ont un type. Les trois types de base sont:\n- int: les nombres entiers (10, -5)\n- float: les nombres à virgule (3.14, -0.5)\n- str: les chaînes de caractères (le texte, \"bonjour\")\n\nAttention: la fonction input() renvoie toujours une chaîne de caractères (str). Si vous voulez faire un calcul avec la réponse, il faut la convertir en nombre avec int() ou float().",
+          "codeExamples": [
+            "annee_naissance_str = input(\"En quelle année êtes-vous né? \")",
+            "annee_naissance_int = int(annee_naissance_str)  # Conversion",
+            "age = 2024 - annee_naissance_int",
+            "print(\"Vous avez ou aurez environ\", age, \"ans cette année.\")"
+          ],
+          "exercise": {
+            "id": "1.5.1",
+            "type": "code-blanks",
+            "title": "Calculer l'Indice de Masse Corporelle (IMC)",
+            "description": "Ce programme doit calculer l'Indice de Masse Corporelle (IMC). Complétez les conversions de type et la formule. La formule est: IMC = poids / (taille²).",
+            "code": "# Demander le poids à l'utilisateur (peut être un nombre à virgule)\npoids_str = input(\"Entrez votre poids en kg : \")\npoids_kg = __(poids_str)\n\n# Demander la taille en mètres (peut être un nombre à virgule)\ntaille_str = input(\"Entrez votre taille en mètres (ex: 1.75) : \")\ntaille_m = __(taille_str)\n\n# Calculer l'IMC\n# Attention à la priorité des opérations, la taille doit être mise au carré\nimc = poids_kg / (taille_m __ 2)\n\nprint(\"Votre Indice de Masse Corporelle est de :\", imc)",
+            "blanks": ["float", "float", "**"],
+            "hints": [
+              "Le poids et la taille ne sont pas forcément des nombres entiers. Quelle fonction de conversion est la plus appropriée?",
+              "Quel est l'opérateur pour la puissance en Python?"
+            ]
+          }
+        }
+      ],
+      "synthesisExercise": {
+        "id": "1.syn",
+        "type": "synthesis",
+        "title": "Convertisseur de Monnaie",
+        "description": "Créer un programme qui demande à l'utilisateur une somme en euros et un taux de conversion, puis qui calcule et affiche la somme équivalente dans une autre monnaie.",
+        "starterCode": "print(\"--- CONVERTISSEUR DE MONNAIE ---\")\n\n# Demander la somme en euros et la convertir en float\nmontant_euros_str = input(\"Quel montant en euros (EUR) souhaitez-vous convertir? \")\n# ... votre code de conversion ici ...\n\n# Demander le nom de la monnaie de destination (ex: Dollar, Yen)\nnom_monnaie_cible = input(\"Quelle est la monnaie de destination? \")\n\n# Demander le taux de conversion (combien de la monnaie cible pour 1 euro)\ntaux_conversion_str = input(\"Combien de \" + nom_monnaie_cible + \" pour 1 EUR? \")\n# ... votre code de conversion ici ...\n\n# Calculer le montant converti\n# ... votre code de calcul ici ...\n\n# Afficher le résultat de manière claire\nprint(_____, \"EUR correspondent à\", _____, ______)",
+        "hints": [
+          "Utilisez la fonction float() pour convertir les entrées de l'utilisateur en nombres à virgule.",
+          "Le calcul est une simple multiplication: montant_converti = montant_euros * taux_conversion.",
+          "Assurez-vous que les noms de vos variables sont cohérents entre leur création et leur utilisation."
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "title": "Prendre des Décisions - Les Conditions if, elif, else",
+      "shortTitle": "Module 2: Conditions",
+      "duration": "1h30",
+      "description": "Apprendre à contrôler le flux d'un programme avec des structures conditionnelles.",
+      "sections": [
+        {
+          "id": "2.1",
+          "title": "La condition if: Si c'est vrai, alors...",
+          "content": "La structure if permet d'exécuter un bloc de code uniquement si une certaine condition est vraie. La syntaxe est if <condition>:. Le code à exécuter si la condition est vraie doit être indenté (décalé vers la droite). On utilise des opérateurs de comparaison pour formuler la condition:\n- == (égal à)\n- != (différent de)\n- < (plus petit que)\n- > (plus grand que)\n- <= (inférieur ou égal)\n- >= (supérieur ou égal)",
+          "codeExamples": [
+            "age = int(input(\"Quel est votre âge? \"))",
+            "if age >= 18:",
+            "    print(\"Vous êtes majeur.\")",
+            "print(\"Fin du programme.\")  # Cette ligne s'exécute toujours"
+          ],
+          "quiz": [
+            {
+              "id": "2.1.1",
+              "type": "multiple-choice",
+              "question": "Quelle sera la sortie du code suivant si l'utilisateur entre 10?\n\nnombre = int(input(\"Entrez un nombre: \"))\nif nombre > 5:\n    print(\"A\")\nif nombre > 15:\n    print(\"B\")\nprint(\"C\")",
+              "options": ["A", "A C", "C"],
+              "correctAnswer": 1,
+              "explanation": "Il y a deux if indépendants. Le premier teste si 10 > 5 (vrai, affiche A), le second teste si 10 > 15 (faux, n'affiche rien), puis C s'affiche toujours."
+            },
+            {
+              "id": "2.1.2",
+              "type": "multiple-choice",
+              "question": "Une condition comme age >= 18 est évaluée par Python. Quel est le type de la valeur résultante?",
+              "options": ["Un nombre (int)", "Une chaîne de caractères (str)", "Un booléen (True ou False)"],
+              "correctAnswer": 2,
+              "explanation": "Une condition produit toujours un booléen: soit True (vrai), soit False (faux)."
+            },
+            {
+              "id": "2.1.3",
+              "type": "multiple-choice",
+              "question": "Lequel de ces opérateurs vérifierait si une variable x n'est PAS égale à 100?",
+              "options": ["x =! 100", "x <> 100", "x != 100"],
+              "correctAnswer": 2,
+              "explanation": "L'opérateur != (point d'exclamation suivi d'un égal) signifie \"différent de\" ou \"pas égal à\"."
+            }
+          ]
+        },
+        {
+          "id": "2.2",
+          "title": "else: Gérer le cas contraire",
+          "content": "Souvent, on veut faire quelque chose si la condition est vraie, et autre chose si elle est fausse. C'est le rôle du else. Il est toujours associé à un if et son bloc de code est exécuté lorsque la condition du if est fausse.",
+          "codeExamples": [
+            "age = int(input(\"Quel est votre âge? \"))",
+            "if age >= 18:",
+            "    print(\"Vous êtes majeur.\")",
+            "else:",
+            "    print(\"Vous êtes mineur.\")"
+          ],
+          "exercise": {
+            "id": "2.2.1",
+            "type": "code-blanks",
+            "title": "Vérifier la parité d'un nombre",
+            "description": "Complétez ce code qui vérifie si un nombre est pair ou impair. Un nombre est pair si le reste de sa division par 2 est égal à 0.",
+            "code": "nombre = int(input(\"Entrez un nombre entier : \"))\n\n# Réalisation de la division euclidienne\nif nombre __ 2 == 0:\n    print(\"Ce nombre est pair.\")\n__:\n    print(\"Ce nombre est __.\")",
+            "blanks": ["%", "else", "impair"],
+            "hints": [
+              "L'opérateur modulo (%) donne le reste d'une division.",
+              "Si un nombre n'est pas pair, qu'est-ce qu'il est?"
+            ]
+          }
+        },
+        {
+          "id": "2.3",
+          "title": "elif: Gérer plusieurs cas",
+          "content": "Et si nous avons plus de deux possibilités? On peut enchaîner les conditions avec elif (contraction de \"else if\"). Python teste les conditions dans l'ordre: la première qui est vraie est exécutée, et toutes les autres (y compris le else final) sont ignorées.",
+          "codeExamples": [
+            "note = float(input(\"Entrez votre note sur 20 : \"))",
+            "if note >= 16:",
+            "    print(\"Très bien!\")",
+            "elif note >= 12:",
+            "    print(\"Bien.\")",
+            "elif note >= 10:",
+            "    print(\"Assez bien.\")",
+            "else:",
+            "    print(\"Insuffisant.\")"
+          ],
+          "exercise": {
+            "id": "2.3.1",
+            "type": "code-blanks",
+            "title": "Déterminer la mention au baccalauréat",
+            "description": "Complétez ce programme qui détermine la mention obtenue au baccalauréat en fonction de la moyenne.",
+            "code": "moyenne = float(input(\"Entrez votre moyenne au baccalauréat : \"))\n\nif moyenne __\n    mention = \"Très Bien\"\n__ moyenne >= 16:\n    mention = \"Bien\"\nelif moyenne >= 14:\n    __\nelif moyenne >= 12:\n    __\n__ moyenne >= 10:\n    mention = \"Passable\"\n__:\n    mention = \"Ajourné\"\n\nprint(\"Résultat :\", __)",
+            "blanks": [">= 18", "elif", "mention = \"Assez Bien\"", "mention = \"Bien\"", "elif", "else", "mention"],
+            "hints": [
+              "Utilisez elif pour toutes les conditions intermédiaires.",
+              "La variable mention contient le résultat textuel à afficher à la fin."
+            ]
+          }
+        }
+      ],
+      "synthesisExercise": {
+        "id": "2.syn",
+        "type": "synthesis",
+        "title": "Simulateur de Tarif de Cinéma",
+        "description": "Créer un programme qui calcule le prix d'un billet de cinéma en fonction de l'âge du spectateur et d'un supplément optionnel pour un film en 3D.\n\nRègles de tarification:\n- Moins de 13 ans: 8€\n- Entre 13 et 17 ans (inclus): 10€\n- 18 ans et plus: 12€\n- Un supplément de 3€ s'applique si le film est en 3D, quel que soit l'âge.",
+        "starterCode": "age = int(input(\"Quel est votre âge? \"))\nest_en_3d = input(\"Le film est-il en 3D? (oui/non) \")\n\n# Première étape: déterminer le prix du billet sans supplément en fonction de l'âge\n# ...\n\n# Deuxième étape: ajouter le supplément 3D au prix précédent du billet si nécessaire\n# ...\n\n# Afficher le résultat du prix du billet de manière compréhensible\nprint(\"_____ :\", prix_billet, \"euros.\")",
+        "hints": [
+          "Utilisez un elif age <= 17: pour gérer le cas du tarif adolescent.",
+          "Pour ajouter le supplément, la ligne de code est prix_billet = prix_billet + 3 (ou en version courte prix_billet += 3)."
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "title": "La Puissance de la Répétition - La Boucle for",
+      "shortTitle": "Module 3: Boucles for",
+      "duration": "1h30",
+      "description": "Introduire la boucle for pour automatiser les tâches répétitives.",
+      "sections": [
+        {
+          "id": "3.1",
+          "title": "La boucle for: Ne vous répétez plus!",
+          "content": "La boucle for permet d'exécuter un bloc de code un certain nombre de fois. La syntaxe est for <variable> in range(<nombre_de_fois>):. Le code à répéter doit être indenté.",
+          "codeExamples": ["# Affiche \"Bonjour!\" 3 fois", "for i in range(3):", "    print(\"Bonjour!\")"],
+          "exercise": {
+            "id": "3.1.1",
+            "type": "code-blanks",
+            "title": "Table de multiplication",
+            "description": "Ce programme doit afficher la table de multiplication d'un nombre choisi par l'utilisateur.",
+            "code": "nombre = int(input(\"Choisissez la table de multiplication à afficher : \"))\n\nprint(\"--- Table de\", nombre, \"---\")\n# La boucle doit aller de 1 à 10\nfor i in range(1, __):\n    resultat = nombre * __\n    print(nombre, \"x\", i, \"=\", resultat)",
+            "blanks": ["11", "i"],
+            "hints": [
+              "La fonction range(start, stop) s'arrête à stop - 1. Si vous voulez inclure 10, jusqu'où devez-vous aller?",
+              "À chaque tour de boucle, par quelle variable devez-vous multiplier nombre?"
+            ]
+          }
+        },
+        {
+          "id": "3.2",
+          "title": "La fonction range()",
+          "content": "La fonction range() est flexible:\n1. range(stop): Crée une séquence de 0 à \"stop\" - 1.\n2. range(start, stop): Crée une séquence de \"start\" à \"stop\" - 1.\n3. range(start, stop, step): Crée une séquence de \"start\" à \"stop\" - 1, en avançant par pas de \"step\".",
+          "codeExamples": [
+            "# Affiche les nombres de 0 à 4",
+            "for i in range(5):",
+            "    print(i)",
+            "",
+            "# Affiche les nombres pairs de 2 à 10",
+            "for n in range(2, 11, 2):",
+            "    print(n)"
+          ],
+          "exercise": {
+            "id": "3.2.1",
+            "type": "code-blanks",
+            "title": "Calculer une factorielle",
+            "description": "Calculez la factorielle d'un nombre. La factorielle de N (notée N!) est le produit de tous les entiers de 1 à N. Par exemple, 5! = 1 x 2 x 3 x 4 x 5 = 120.",
+            "code": "n = 5\nresultat_factorielle = 1\n# On initialise à 1 car on va le multiplier (c'est l'élément neutre de la multiplication)\n\nfor i in range(1, n + 1):\n    # À chaque tour, on multiplie le résultat actuel par le nombre i\n    resultat_factorielle = resultat_factorielle * __\n\nprint(\"La factorielle de\", n, \"est\", resultat_factorielle)",
+            "blanks": ["i"],
+            "hints": [
+              "La variable i prendra les valeurs 1, 2, 3, 4, 5. À chaque fois, vous devez l'utiliser pour mettre à jour resultat_factorielle."
+            ]
+          }
+        }
+      ],
+      "synthesisExercise": {
+        "id": "3.syn",
+        "type": "synthesis",
+        "title": "Le Jeu du FizzBuzz",
+        "description": "Écrire un programme qui affiche les nombres de 1 à 100, mais avec des règles spéciales:\n- Si le nombre est un multiple de 3, affichez \"Fizz\" à la place du nombre.\n- Si le nombre est un multiple de 5, affichez \"Buzz\" à la place du nombre.\n- Si le nombre est un multiple de 3 et de 5, affichez \"FizzBuzz\".\n- Sinon, affichez le nombre normalement.",
+        "starterCode": "# La boucle doit parcourir les nombres de 1 à 100\nfor nombre in range(____):\n    # La condition la plus spécifique doit être testée en premier!\n    # Est-ce que le nombre est divisible par 3 ET par 5?\n    if nombre ___ and nombre ____:\n        print(\"FizzBuzz\")\n    # Sinon, est-ce qu'il est seulement divisible par 3?\n    # ... votre code ici ...\n    # Sinon, est-ce qu'il est seulement divisible par 5?\n    # ... votre code ici ...\n    # Sinon (si aucune des conditions précédentes n'est vraie)\n    else:\n        # ... votre code pour afficher le nombre ...",
+        "hints": [
+          "L'ordre des conditions est crucial. Si vous testez la division euclidienne par 3 en premier, vous n'entrerez jamais dans la condition \"FizzBuzz\" pour le nombre 15.",
+          "Utilisez elif nombre % 3 == 0: et elif nombre % 5 == 0: pour les cas intermédiaires.",
+          "Dans le else final, la commande est simplement print(nombre)."
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "title": "La Répétition Intelligente - La Boucle while",
+      "shortTitle": "Module 4: Boucles while",
+      "duration": "1h30",
+      "description": "Introduire la boucle while pour les situations où on ne connaît pas à l'avance le nombre de répétitions.",
+      "sections": [
+        {
+          "id": "4.1",
+          "title": "La boucle while",
+          "content": "La syntaxe est while <condition>:. Le bloc de code indenté s'exécute en boucle tant que la condition reste vraie. Il est crucial de s'assurer que quelque chose à l'intérieur de la boucle puisse rendre la condition fausse, sinon on crée une boucle infinie!",
+          "codeExamples": [
+            "reponse = \"\"",
+            "while reponse != \"oui\":",
+            "    reponse = input(\"Voulez-vous quitter (oui/non)? \")",
+            "print(\"Au revoir!\")"
+          ],
+          "exercise": {
+            "id": "4.1.1",
+            "type": "code-blanks",
+            "title": "Remplissage de réservoir",
+            "description": "Ce programme simule le remplissage d'un réservoir. Il s'arrête quand le réservoir est plein (100L) ou après 5 tentatives de remplissage.",
+            "code": "capacite_max = 100\nniveau_actuel = 0\nnombre_ajouts = 0\n\n# La boucle continue TANT QUE le niveau est inférieur au max ET qu'on a fait moins de 5 ajouts\nwhile niveau_actuel __ capacite_max and __ < 5:\n    ajout = int(input(\"Combien de litres ajoutez-vous? \"))\n    niveau_actuel += ajout\n    __ += 1  # Incrémente le compteur d'ajouts\n    print(\"Niveau actuel :\", niveau_actuel, \"L\")\n\nprint(\"Remplissage terminé.\")",
+            "blanks": ["<", "nombre_ajouts", "nombre_ajouts"],
+            "hints": [
+              "La deuxième partie de la condition while doit vérifier la variable qui compte le nombre d'ajouts.",
+              "À l'intérieur de la boucle, n'oubliez pas de mettre à jour cette même variable de comptage."
+            ]
+          }
+        }
+      ],
+      "synthesisExercise": {
+        "id": "4.syn",
+        "type": "synthesis",
+        "title": "Le Juste Prix Amélioré",
+        "description": "Créer une version avancée du jeu du \"Juste Prix\" où le joueur n'a qu'un nombre limité d'essais pour trouver le nombre secret.\n\nRègles:\n- L'ordinateur choisit un nombre secret entre 1 et 100.\n- Le joueur a 7 essais pour le deviner.\n- Après chaque essai, le programme indique si c'est plus, si c'est moins, ou si c'est gagné.\n- Le jeu s'arrête si le joueur trouve le nombre ou s'il a épuisé ses 7 essais.",
+        "starterCode": "import random\n\nnombre_secret = random.randint(1, 100)\nessais_restants = 7\ntrouve = False\n\nprint(\"J'ai choisi un nombre entre 1 et 100. Vous avez 7 essais.\")\n\n# La boucle doit continuer TANT QU'il reste des essais ET que le nombre n'a pas été trouvé\nwhile essais_restants __ 0 and trouve == False:\n    print(\"Il vous reste\", essais_restants, \"essai(s).\")\n    proposition = int(input(\"Votre proposition? \"))\n    \n    if ____:\n        print(\"C'est plus!\")\n    elif ____:\n        print(\"C'est moins!\")\n    else:\n        print(\"Bravo! Vous avez trouvé le nombre\", nombre_secret, \"!\")\n        # ... Mettre à jour la variable qui indique que le nombre est trouvé ...\n    \n    # ... Décrémenter le nombre d'essais restants ...\n\n# Après la boucle, vérifier pourquoi on en est sorti\nif not trouve:\n    print(\"Dommage! Vous avez perdu. Le nombre était\", nombre_secret)",
+        "hints": [
+          "Lorsque le joueur trouve le nombre, il faut changer la variable trouve à True pour que la condition de la boucle while devienne fausse.",
+          "À chaque tour de boucle, il faut diminuer le compteur d'essais: essais_restants = essais_restants - 1.",
+          "Le if not trouve: à la fin signifie \"si la variable trouve est toujours False\"."
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "title": "Organiser son Code - Les Fonctions",
+      "shortTitle": "Module 5: Fonctions",
+      "duration": "1h30",
+      "description": "Apprendre à décomposer un problème complexe en sous-problèmes plus simples à l'aide de fonctions.",
+      "sections": [
+        {
+          "id": "5.1",
+          "title": "Définir et appeler une fonction",
+          "content": "On définit une fonction avec le mot-clé def, suivi du nom de la fonction et de parenthèses. Le code de la fonction est indenté. Pour exécuter ce code, on appelle la fonction en écrivant son nom suivi des parenthèses.",
+          "codeExamples": [
+            "# Définition de la fonction",
+            "def afficher_menu():",
+            "    print(\"1. Jouer\")",
+            "    print(\"2. Options\")",
+            "    print(\"3. Quitter\")",
+            "",
+            "# Appel de la fonction",
+            "print(\"--- MENU PRINCIPAL ---\")",
+            "afficher_menu()"
+          ]
+        },
+        {
+          "id": "5.2",
+          "title": "Les paramètres et les arguments",
+          "content": "Une fonction devient vraiment utile quand on peut lui passer des informations. Les paramètres sont des variables déclarées dans la définition de la fonction. Les arguments sont les valeurs que l'on donne à ces paramètres lors de l'appel.",
+          "codeExamples": [
+            "def saluer(nom):  # 'nom' est un paramètre",
+            "    print(\"Bonjour,\", nom, \"!\")",
+            "",
+            "saluer(\"Alice\")  # \"Alice\" est un argument",
+            "saluer(\"Bob\")    # \"Bob\" est un argument"
+          ]
+        },
+        {
+          "id": "5.3",
+          "title": "La valeur de retour avec return",
+          "content": "Une fonction peut aussi renvoyer un résultat. Le mot-clé return met fin à l'exécution de la fonction et renvoie une valeur, que l'on peut stocker dans une variable.",
+          "codeExamples": [
+            "def addition(a, b):",
+            "    resultat = a + b",
+            "    return resultat",
+            "",
+            "somme = addition(5, 3)  # La valeur retournée (8) est stockée dans 'somme'",
+            "print(somme)  # Affiche 8"
+          ],
+          "exercise": {
+            "id": "5.3.1",
+            "type": "code-blanks",
+            "title": "Vérifier si un nombre est premier",
+            "description": "Créez une fonction qui vérifie si un nombre est premier. Un nombre premier est un entier supérieur à 1 qui n'a que deux diviseurs: 1 et lui-même.",
+            "code": "def est_premier(nombre):\n    if nombre <= 1:\n        return __  # Les nombres inférieurs ou égaux à 1 ne sont pas premiers\n    \n    # On teste la divisibilité de 2 jusqu'à la racine carrée du nombre\n    # (une optimisation, mais ici on va jusqu'à nombre-1 pour simplifier)\n    for i in range(2, nombre):\n        if nombre % i == 0:\n            return __  # Si on trouve un diviseur, il n'est pas premier\n    \n    # Si la boucle se termine sans trouver de diviseur, le nombre est premier\n    return __\n\n# Test de la fonction\nprint(\"Le nombre 7 est premier :\", est_premier(7))   # Doit afficher True\nprint(\"Le nombre 10 est premier :\", est_premier(10)) # Doit afficher False",
+            "blanks": ["False", "False", "True"],
+            "hints": [
+              "La fonction doit renvoyer une valeur booléenne: True si le nombre est premier, False sinon.",
+              "Si on trouve un diviseur, on sait immédiatement que le nombre n'est pas premier, on peut donc arrêter la fonction et renvoyer False."
+            ]
+          }
+        }
+      ],
+      "synthesisExercise": {
+        "id": "5.syn",
+        "type": "synthesis",
+        "title": "La Boîte à Outils Mathématiques",
+        "description": "Créer un programme qui propose un menu à l'utilisateur. Chaque option du menu appelle une fonction différente qui réalise un calcul mathématique.\n\nFonctions à créer:\n1. calculer_perimetre_cercle(rayon): Calcule et renvoie le périmètre d'un cercle (2 × π × rayon).\n2. verifier_parite(nombre): Ne renvoie rien, mais affiche si le nombre est \"pair\" ou \"impair\".\n3. calculer_puissance(nombre, exposant): Calcule et renvoie nombre élevé à la puissance exposant.",
+        "starterCode": "import math  # On aura besoin de math.pi\n\n# --- Définition des fonctions ---\ndef calculer_perimetre_cercle(rayon):\n    # ... votre code ici ...\n    return 2 * math.pi * rayon\n\ndef verifier_parite(nombre):\n    # ... votre code ici (avec un if/else et un print) ...\n\ndef calculer_puissance(nombre, exposant):\n    # ... votre code ici (avec l'opérateur **) ...\n\n# --- Programme Principal ---\nprint(\"--- Boîte à Outils Mathématiques ---\")\nprint(\"1. Calculer le périmètre d'un cercle\")\nprint(\"2. Vérifier la parité d'un nombre\")\nprint(\"3. Calculer une puissance\")\nchoix = input(\"Votre choix (1, 2, 3)? \")\n\nif choix == \"1\":\n    r = float(input(\"Entrez le rayon : \"))\n    perimetre = calculer_perimetre_cercle(r)\n    print(\"Le périmètre est :\", perimetre)\nelif choix == \"2\":\n    n = int(input(\"Entrez un nombre entier : \"))\n    # ... appelez la fonction verifier_parite ici ...\nelif choix == \"3\":\n    b = float(input(\"Entrez le nombre de base : \"))\n    e = int(input(\"Entrez l'exposant : \"))\n    # ... appelez la fonction calculer_puissance et affichez le résultat ...\nelse:\n    print(\"Choix invalide.\")",
+        "hints": [
+          "Pour verifier_parite, utilisez la même logique que dans le module 2 (nombre % 2 == 0).",
+          "Pour calculer_puissance, la ligne de retour est simplement return nombre ** exposant.",
+          "N'oubliez pas que verifier_parite ne renvoie rien, il faut donc juste l'appeler: verifier_parite(n)."
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "title": "Gérer des Collections de Données - Les Listes",
+      "shortTitle": "Module 6: Listes",
+      "duration": "1h30",
+      "description": "Introduire les listes, une structure de données fondamentale pour stocker des collections d'éléments.",
+      "sections": [
+        {
+          "id": "6.1",
+          "title": "Créer et accéder à une liste",
+          "content": "Une liste est une collection ordonnée d'éléments, définie avec des crochets []. Pour accéder à un élément, on utilise son index (sa position), en commençant par 0 pour le premier élément.",
+          "codeExamples": [
+            "notes = [12.5, 18, 9, 15.5]",
+            "premiere_note = notes[0]  # Accède au premier élément (12.5)",
+            "troisieme_note = notes[2]  # Accède au troisième élément (9)",
+            "",
+            "print(\"La première note est\", premiere_note)"
+          ]
+        },
+        {
+          "id": "6.2",
+          "title": "Parcourir une liste avec une boucle for",
+          "content": "La boucle for est l'outil parfait pour effectuer une opération sur chaque élément d'une liste.",
+          "codeExamples": [
+            "courses = [\"pommes\", \"lait\", \"pain\"]",
+            "",
+            "print(\"Liste de courses :\")",
+            "for element in courses:",
+            "    print(\"-\", element)"
+          ]
+        },
+        {
+          "id": "6.3",
+          "title": "Modifier une liste",
+          "content": "Les listes sont mutables, ce qui signifie qu'on peut les modifier après leur création. La méthode .append() est la plus courante pour ajouter un élément à la fin de la liste.",
+          "codeExamples": [
+            "invites = [\"Alice\", \"Bob\"]",
+            "print(\"Invités initiaux :\", invites)",
+            "",
+            "invites.append(\"Charlie\")",
+            "print(\"Invités après ajout :\", invites)"
+          ],
+          "exercise": {
+            "id": "6.3.1",
+            "type": "code-blanks",
+            "title": "Trouver la valeur maximale",
+            "description": "Trouvez la valeur maximale dans une liste, sans utiliser la fonction max() intégrée.",
+            "code": "nombres = [10, 25, 42, 15, 37]\n\n# On suppose que le premier élément est le plus grand au début\nvaleur_max = nombres[__]\n\n# On parcourt la liste à partir du DEUXIÈME élément\nfor i in range(1, len(nombres)):\n    # Si on trouve un nombre plus grand que notre maximum actuel...\n    if nombres[i] > __:\n        # ... il devient le nouveau maximum\n        valeur_max = nombres[__]\n\nprint(\"La valeur maximale dans la liste est :\", valeur_max)  # Doit afficher 42",
+            "blanks": ["0", "valeur_max", "i"],
+            "hints": [
+              "L'index du premier élément est 0.",
+              "À l'intérieur de la boucle, vous devez comparer l'élément actuel (nombres[i]) avec le maximum que vous avez trouvé jusqu'à présent (valeur_max)."
+            ]
+          }
+        }
+      ],
+      "synthesisExercise": {
+        "id": "6.syn",
+        "type": "synthesis",
+        "title": "Gestionnaire de Tâches Amélioré",
+        "description": "Créer un programme qui permet à l'utilisateur de gérer une liste de tâches.\n\nFonctionnalités:\n1. Ajouter une tâche: L'utilisateur entre une tâche. Si elle n'est pas déjà dans la liste, elle est ajoutée.\n2. Supprimer une tâche: L'utilisateur entre le numéro de la tâche à supprimer.\n3. Afficher les tâches: Affiche la liste des tâches numérotées.\n4. Quitter.",
+        "starterCode": "taches = []\nchoix = \"\"\n\nwhile choix != \"4\":\n    print(\"\\n1. Ajouter | 2. Supprimer | 3. Afficher | 4. Quitter\")\n    choix = input(\"Votre choix? \")\n    \n    if choix == \"1\":\n        nouvelle_tache = input(\"Nom de la tâche : \")\n        if nouvelle_tache in taches:\n            print(\"Erreur : cette tâche existe déjà.\")\n        else:\n            # ... ajouter la tâche à la liste ...\n            print(\"Tâche ajoutée.\")\n    elif choix == \"2\":\n        print(\"--- Tâches Actuelles ---\")\n        for index, tache in enumerate(taches):\n            print(index + 1, \"-\", tache)\n        num_a_supprimer = int(input(\"Numéro de la tâche à supprimer : \"))\n        if 1 <= num_a_supprimer <= len(taches):\n            # ... supprimer la tâche de la liste (attention à l'index!) ...\n            print(\"Tâche supprimée.\")\n        else:\n            print(\"Erreur : numéro de tâche invalide.\")\n    elif choix == \"3\":\n        print(\"\\n--- LISTE DES TÂCHES ---\")\n        if not taches:  # Si la liste est vide\n            print(\"(Aucune tâche pour le moment)\")\n        else:\n            for index, tache in enumerate(taches):\n                print(index + 1, \"-\", tache)\n    elif choix == \"4\":\n        print(\"Au revoir!\")",
+        "hints": [
+          "Pour ajouter une tâche, la méthode est taches.append(nouvelle_tache).",
+          "Pour supprimer, la méthode est taches.pop(index). Attention, l'utilisateur donne un numéro (commençant à 1), mais l'index de la liste commence à 0.",
+          "Utilisez enumerate pour afficher une liste avec des numéros."
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "title": "Étendre les Possibilités - Les Modules math et random",
+      "shortTitle": "Module 7: Modules",
+      "duration": "1h30",
+      "description": "Découvrir comment importer et utiliser des modules pour accéder à des fonctionnalités pré-écrites.",
+      "sections": [
+        {
+          "id": "7.1",
+          "title": "Importer un module",
+          "content": "Pour utiliser les outils d'un module, il faut d'abord le rendre disponible dans notre script avec le mot-clé import. Une fois importé, on accède à ses fonctions en utilisant la syntaxe nom_du_module.nom_de_la_fonction().",
+          "codeExamples": [
+            "import math",
+            "",
+            "# Utilise la constante pi du module math",
+            "print(\"La valeur de pi est :\", math.pi)"
+          ]
+        },
+        {
+          "id": "7.2",
+          "title": "Le module math",
+          "content": "Ce module fournit des outils mathématiques avancés.\n- math.sqrt(x): Calcule la racine carrée de x.\n- math.cos(x), math.sin(x): Fonctions trigonométriques (avec x en radians).\n- math.pow(x, y): Calcule x^y.",
+          "codeExamples": [
+            "import math",
+            "",
+            "racine_de_81 = math.sqrt(81)",
+            "print(\"La racine carrée de 81 est\", racine_de_81)  # Affiche 9.0"
+          ]
+        },
+        {
+          "id": "7.3",
+          "title": "Le module random",
+          "content": "Ce module est utilisé pour générer des nombres aléatoires, ce qui est très utile pour les simulations et les jeux.\n- random.randint(a, b): Renvoie un entier aléatoire entre a et b (inclus).\n- random.choice(liste): Renvoie un élément au hasard depuis une liste.\n- random.random(): Renvoie un flottant aléatoire entre 0.0 et 1.0.",
+          "codeExamples": [
+            "import random",
+            "",
+            "# Simule un lancer de dé à 6 faces",
+            "lancer_de = random.randint(1, 6)",
+            "print(\"Résultat du lancer :\", lancer_de)",
+            "",
+            "# Choisit un gagnant au hasard",
+            "participants = [\"Alice\", \"Bob\", \"Charlie\"]",
+            "gagnant = random.choice(participants)",
+            "print(\"Le gagnant est :\", gagnant)"
+          ],
+          "exercise": {
+            "id": "7.3.1",
+            "type": "code-blanks",
+            "title": "Simulation de lancers de dés",
+            "description": "Simulez 1000 lancers de deux dés à 6 faces et comptez combien de fois la somme des deux dés est égale à 7.",
+            "code": "import random\n\ncompteur_de_7 = 0\nnombre_de_lancers = 1000\n\nfor i in range(__):\n    de1 = random.randint(1, 6)\n    de2 = random.__(1, 6)\n    \n    somme = de1 + de2\n    \n    if somme == __:\n        compteur_de_7 += 1\n\nprint(\"Sur\", nombre_de_lancers, \"lancers, la somme 7 a été obtenue\", compteur_de_7, \"fois.\")",
+            "blanks": ["nombre_de_lancers", "randint", "7"],
+            "hints": [
+              "La boucle for doit s'exécuter nombre_de_lancers fois.",
+              "La fonction pour obtenir un entier aléatoire dans un intervalle est randint.",
+              "La condition if doit vérifier si la somme est égale à la valeur que nous cherchons à compter."
+            ]
+          }
+        }
+      ],
+      "synthesisExercise": {
+        "id": "7.syn",
+        "type": "synthesis",
+        "title": "Pierre-Feuille-Ciseaux en 2 Manches Gagnantes",
+        "description": "Créer un jeu de Pierre-Feuille-Ciseaux où l'utilisateur joue contre l'ordinateur. La partie se termine dès qu'un des deux joueurs a remporté 2 manches.",
+        "starterCode": "import random\n\noptions = [\"pierre\", \"feuille\", \"ciseaux\"]\nscore_joueur = 0\nscore_ordi = 0\n\n# La partie continue TANT QUE personne n'a atteint 2 points\nwhile score_joueur < 2 and score_ordi < 2:\n    print(f\"\\n--- SCORE: Joueur {score_joueur} - {score_ordi} Ordinateur ---\")\n    choix_joueur = input(\"Choisissez pierre, feuille, ou ciseaux : \").lower()\n    choix_ordinateur = random.choice(options)\n    print(f\"L'ordinateur choisit : {choix_ordinateur}\")\n    \n    if choix_joueur == choix_ordinateur:\n        print(\"Manche nulle!\")\n    elif (choix_joueur == \"pierre\" and choix_ordinateur == \"ciseaux\") or \\\n         (choix_joueur == \"feuille\" and choix_ordinateur == \"pierre\") or \\\n         (choix_joueur == \"ciseaux\" and choix_ordinateur == \"feuille\"):\n        print(\"Vous gagnez la manche!\")\n        # ... Mettre à jour le score du joueur ...\n    else:\n        print(\"L'ordinateur gagne la manche!\")\n        # ... Mettre à jour le score de l'ordinateur ...\n\n# A la fin de la boucle, déterminer le gagnant final\nprint(\"\\n--- FIN DE LA PARTIE ---\")\nif score_joueur == 2:\n    print(\"Félicitations, vous avez gagné la partie!\")\nelse:\n    print(\"Dommage, l'ordinateur a gagné la partie!\")",
+        "hints": [
+          "Pour mettre à jour les scores, utilisez score_joueur += 1 ou score_ordi += 1 dans les blocs elif et else correspondants.",
+          "La fonction lower() sur le input permet de convertir la saisie de l'utilisateur en minuscules, pour éviter les erreurs de casse."
+        ]
+      }
+    }
+  ]
+}
