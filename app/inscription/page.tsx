@@ -1,7 +1,9 @@
+// -----------------------------------------------------------------
+// FICHIER MODIFIÉ : app/inscription/page.jsx
+// -----------------------------------------------------------------
 "use client"
 
 import type React from "react"
-
 import Link from "next/link"
 import { useState } from "react"
 import { useRouter } from "next/navigation"
@@ -9,6 +11,10 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Input } from "@/components/ui/input"
 import { Checkbox } from "@/components/ui/checkbox"
+
+// <-- MODIFICATION 1 : Importer notre client Supabase
+// (Ajustez le chemin si besoin, mais "@/lib/..." devrait fonctionner)
+import { supabase } from "@/lib/supabaseClient"
 
 export default function InscriptionPage() {
   const router = useRouter()
@@ -21,17 +27,62 @@ export default function InscriptionPage() {
   })
   const [loading, setLoading] = useState(false)
 
-  const handleSubmit = (e: React.FormEvent) => {
+  // <-- MODIFICATION 2 : Ajouter un état pour les messages d'erreur ou de succès
+  const [message, setMessage] = useState("")
+
+  // <-- MODIFICATION 3 : Transformer la fonction en "async" pour attendre Supabase
+// Dans app/inscription/page.jsx
+
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
-    if (formData.password === formData.confirmPassword && formData.acceptTerms) {
-      setLoading(true)
-      setTimeout(() => {
-        if (typeof window !== "undefined") {
-          sessionStorage.setItem("isLoggedIn", "true")
-          sessionStorage.setItem("userEmail", formData.email)
+    setMessage("") 
+
+    if (formData.password !== formData.confirmPassword) {
+      setMessage("Les mots de passe ne correspondent pas.")
+      return
+    }
+    if (!formData.acceptTerms) {
+      setMessage("Vous devez accepter les conditions d'utilisation.")
+      return
+    }
+    
+    setLoading(true)
+
+    try {
+      // 1. MODIFICATION : On passe le 'nom' dans les 'options.data'
+      // La base de données pourra lire cette information.
+      const { data, error } = await supabase.auth.signUp({
+        email: formData.email,
+        password: formData.password,
+        options: {
+          data: {
+            username: formData.nom // C'est ici qu'on passe le nom complet
+          }
         }
+      })
+
+      if (error) {
+        throw error // S'il y a une erreur (ex: email existe déjà)
+      }
+
+      // 2. SUPPRESSION : Nous supprimons tout le bloc "if (data.user) { ... }"
+      // La base de données s'en occupe maintenant.
+
+      // --- Tout a fonctionné (Auth) ---
+      setLoading(false)
+
+      // 3. On vérifie si l'utilisateur doit confirmer son email
+      if (data.session) {
+        // CAS 1: Confirmation email DÉSACTIVÉE. L'utilisateur est connecté.
         router.push("/formations/python")
-      }, 500)
+      } else {
+        // CAS 2: Confirmation email ACTIVÉE.
+        setMessage("Inscription réussie ! Veuillez vérifier votre boîte de réception pour confirmer votre e-mail.")
+      }
+
+    } catch (error: any) {
+      setLoading(false)
+      setMessage(`Erreur : ${error.message}`)
     }
   }
 
@@ -62,6 +113,7 @@ export default function InscriptionPage() {
           </CardHeader>
           <CardContent className="pt-6 space-y-6">
             <form onSubmit={handleSubmit} className="space-y-4">
+              {/* ... (Le reste de votre formulaire 'nom' et 'email' ne change pas) ... */}
               <div>
                 <label className="block text-sm font-medium mb-2">Nom complet</label>
                 <Input
@@ -126,9 +178,17 @@ export default function InscriptionPage() {
                 </label>
               </div>
 
+              {/* <-- MODIFICATION 5 : Afficher le message d'erreur ou de succès --> */}
+              {message && (
+                <p className={`text-sm text-center ${message.startsWith('Erreur') ? 'text-red-500' : 'text-green-500'}`}>
+                  {message}
+                </p>
+              )}
+
               <Button
                 type="submit"
-                disabled={!formData.acceptTerms || formData.password !== formData.confirmPassword || loading}
+                // La logique 'disabled' est maintenant plus simple
+                disabled={loading}
                 className="w-full gradient-accent-button text-white border-0 disabled:opacity-50"
               >
                 {loading ? "Inscription..." : "S'inscrire"}
@@ -144,6 +204,7 @@ export default function InscriptionPage() {
           </CardContent>
         </Card>
 
+        {/* ... (Le reste de votre page ne change pas) ... */}
         <p className="text-center text-xs text-muted-foreground mt-8">
           Démo: Remplissez tous les champs pour créer un compte
         </p>
